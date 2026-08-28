@@ -98,7 +98,7 @@ class YOLODetector:
                 conf = float(box.conf[0])
 
                 # Filter out low-confidence detections
-                if conf < 0.6:
+                if conf < 0.5 :
                     continue
 
                 track_id = int(box.id.item())

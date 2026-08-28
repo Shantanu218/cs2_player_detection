@@ -7,6 +7,7 @@ without touching the detection logic.
 """
 
 from pathlib import Path
+import pyautogui
 
 # Model path (best.pt) 
 ROOT_DIR = Path(__file__).resolve().parent
@@ -16,11 +17,10 @@ MODEL_PATH = ROOT_DIR / "models" / "best.pt"
 FPS = 180
 
 # Native monitor resolution
-SCREEN_WIDTH = 2560
-SCREEN_HEIGHT = 1440
+SCREEN_WIDTH, SCREEN_HEIGHT = pyautogui.size()
 
 # Size of the capture region centered on screen (must be multiple of max stride 32)
-BOX_WIDTH = 736
+BOX_WIDTH = 960
 BOX_HEIGHT = int((BOX_WIDTH / SCREEN_WIDTH) * SCREEN_HEIGHT)
 
 CENTER_X = SCREEN_WIDTH // 2
@@ -39,6 +39,6 @@ REGION = (
 # Higher values = smoother movement but more latency.
 SMOOTHING_ALPHA = 0.7
 
-# Set team for optional teammate filtering
+# Set team for teammate filtering (optional)
 MY_TEAM = "NONE"  # "CT", "T", "NONE"
 

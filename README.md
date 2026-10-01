@@ -178,7 +178,7 @@ Running detection alone on every frame can result in inconsistent object localiz
 ## Results
 
 - Successfully trained a custom YOLO model on 2,500+ annotated images
-- Achieved real-time inference on live gameplay footage, averaging **~53 FPS** with a full pipeline latency of **~18.8ms**
+- Achieved real-time inference on live gameplay footage, averaging **~85 FPS** with a full pipeline latency of **~11.8ms**
 - Stable multi-object tracking across frames using ByteTrack
 - Fully functional desktop overlay with low-latency rendering
 

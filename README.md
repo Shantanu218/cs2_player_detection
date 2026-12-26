@@ -1,5 +1,6 @@
 # CS2 Real-Time Object Detection Overlay
 
+[![Watch on YouTube](https://img.shields.io/badge/YouTube-Watch_Full_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=F-zyG7Car6M)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-008B8B?style=for-the-badge)
@@ -12,14 +13,21 @@ A real-time computer vision system that detects and tracks Counter-Strike 2 play
 
 ## Demo
 
-The `assets/` folder includes a demo video and 50 annotated frames from the training dataset for reference.
-
-[▶️ Watch a demo video](assets/demo.mp4)
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=F-zyG7Car6M">
+    <img src="https://img.youtube.com/vi/F-zyG7Car6M/maxresdefault.jpg" alt="Building a real-time player detection system for CS2 - YouTube Demo" width="720" />
+  </a>
+  <p>
+    <a href="https://www.youtube.com/watch?v=F-zyG7Car6M"><strong>Watch the full walkthrough &amp; live demo on YouTube</strong></a>
+  </p>
+</div>
 
 The demo shows:
-- Real-time player detection
-- Bounding box tracking
-- Live overlay rendering
+- Real-time player detection (~85 FPS / ~11.8ms pipeline latency)
+- Persistent multi-object bounding box tracking with ByteTrack
+- Live transparent click-through overlay rendering
+
+> A local clip (`assets/demo.mp4`) and 50 annotated frames from the training dataset are also included in the [`assets/`](assets/) folder for reference.
 
 ## Features
 
